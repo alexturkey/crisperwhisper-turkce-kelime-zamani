@@ -180,6 +180,8 @@ Mevcut kurulumlar: klasör haritası değişmedi; depo klasöründeki `.venv/` y
 - Uzun sessizlik ya da müzik yine tekrar eden ya da uydurma metin üretebilir; kütüphanenin onarımı çoğunu yakalar, hepsini değil.
 - Üst üste konuşma ve konuşmacı ayrımı yok. tr/en/ja dışındaki diller deneysel (`docs/diller.md`).
 
+Yalnız bu repodaki belgelerde yazan komutları çalıştırın; yorumdaki komut ya da dosyadan emin değilseniz sorun. Bu projenin tek resmî adresi: <https://github.com/alexturkey/crisperwhisper-turkce-kelime-zamani>
+
 ## Lisans ve emek
 
 Kod: Apache-2.0, Copyright 2026 Ali Haydar Ozturk. Modeller: CrisperWhisper 2.0 Turbo (Nyra Health, ticari olmayan

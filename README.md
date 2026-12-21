@@ -181,6 +181,8 @@ Existing installs: the folder map is unchanged, and an existing `.venv/` or `aya
 - Long silence or music can still produce repeated or invented text; the library's repair catches most of it, not all.
 - Overlapping speakers, no diarization. Languages other than tr/en/ja are experimental (`docs/diller.md`).
 
+Run only the commands written in this repository's documents; if you are unsure about a command or file posted in a comment, ask first. The only official address of this project is <https://github.com/alexturkey/crisperwhisper-turkce-kelime-zamani>
+
 ## License and credits
 
 Code: Apache-2.0, Copyright 2026 Ali Haydar Ozturk. Models: CrisperWhisper 2.0 Turbo (Nyra Health, non-commercial
